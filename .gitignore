@@ -1,0 +1,30 @@
+# Environment & secrets
+.env
+backend/.env
+frontend/.env
+*.env.local
+
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+
+# Local SQLite databases & generated PDFs
+*.db
+*.sqlite
+*.sqlite3
+backend/storage/statements/*.pdf
+backups/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+npm-debug.log*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
