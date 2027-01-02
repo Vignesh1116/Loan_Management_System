@@ -86,4 +86,4 @@ Tests cover:
 - Strict Customer A vs Customer B data isolation & RBAC
 - PDF statement generation, WhatsApp share tracking, CSV/PDF reports
 
-See [DEPLOYMENT.md](DEPLOYMENT.md) for production deployment and backup guidance.
+See [USER_GUIDE.md](USER_GUIDE.md) for the complete Admin & Customer usage guide, and [DEPLOYMENT.md](DEPLOYMENT.md) for production deployment and backup guidance.
